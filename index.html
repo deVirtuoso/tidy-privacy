@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tidy — Privacy Policy</title>
+<meta name="description" content="Privacy policy for the Tidy Android launcher. Tidy has no internet permission and collects nothing.">
+<style>
+  :root { --ink:#1b1f2a; --muted:#5b6070; --accent:#4152B0; --line:#e7e9f2; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+         color:var(--ink); line-height:1.6; background:#f6f7fb; }
+  .hero { background:linear-gradient(120deg,#4F6BD6,#4B44D6 55%,#00A99B); color:#fff;
+          padding:48px 24px; }
+  .wrap { max-width:760px; margin:0 auto; }
+  .hero h1 { margin:0; font-size:32px; letter-spacing:-.4px; }
+  .hero p { margin:6px 0 0; opacity:.9; }
+  main { background:#fff; max-width:760px; margin:-24px auto 48px; padding:32px 28px;
+         border-radius:16px; box-shadow:0 12px 40px rgba(20,26,70,.08); }
+  h2 { font-size:20px; margin:28px 0 8px; }
+  h2:first-child { margin-top:0; }
+  p, li { color:var(--ink); }
+  .muted { color:var(--muted); font-size:14px; }
+  ul { padding-left:20px; }
+  a { color:var(--accent); }
+  code { background:#eef0f8; padding:1px 6px; border-radius:6px; font-size:.9em; }
+  .callout { background:#eef0f8; border-left:4px solid var(--accent); padding:14px 18px;
+             border-radius:0 10px 10px 0; margin:16px 0; }
+  table { border-collapse:collapse; width:100%; margin:12px 0; font-size:15px; }
+  th, td { text-align:left; padding:9px 10px; border-bottom:1px solid var(--line);
+           vertical-align:top; }
+  th { color:var(--muted); font-weight:600; font-size:13px; text-transform:uppercase;
+       letter-spacing:.4px; }
+  footer { max-width:760px; margin:0 auto 40px; color:var(--muted); font-size:13px;
+           padding:0 28px; }
+</style>
+</head>
+<body>
+  <div class="hero"><div class="wrap">
+    <h1>Tidy — Privacy Policy</h1>
+    <p class="muted" style="color:#e7e9ff">Last updated: 17 August 2026</p>
+  </div></div>
+
+  <main>
+    <p>Tidy (“the app”) is a home-screen launcher that sorts your apps into folders. This
+      policy explains what the app does with your information. In short: <strong>everything
+      happens on your device, and nothing is collected, transmitted, or shared.</strong></p>
+
+    <div class="callout">
+      <p style="margin:0"><strong>Tidy does not have the <code>INTERNET</code> permission.</strong>
+        This is not a policy promise — it is a technical fact you can verify. The permission is
+        absent from the app's manifest, which means Android will not allow the app's process to
+        open a network connection at all. There is no server to send anything to, because the
+        app cannot reach one.</p>
+    </div>
+
+    <h2>What Tidy accesses</h2>
+    <ul>
+      <li><strong>The list of apps installed on your device.</strong> A launcher's core job is
+        drawing your apps, so it reads their names, package names and icons through Android's
+        standard launcher API. This happens entirely in the app's own process.</li>
+      <li><strong>What each app declares about itself.</strong> To decide that a banking app
+        belongs in “Money” and a camera app in “Photos”, Tidy reads the public declarations
+        inside each installed app — the permissions it requests, the hardware features it
+        needs, and the kinds of link it can open. This is how categorisation works without
+        asking a server what your apps are.</li>
+      <li><strong>App usage statistics — only if you choose to allow it.</strong> If you grant
+        Usage Access in Android's system settings, Tidy reads how many times you have opened
+        each app, how long you have spent in it, and when you last used it. This powers the
+        “most used” sort orders and the adaptive dock. It is entirely optional and the app
+        works without it.</li>
+      <li><strong>Your own arrangement.</strong> The folders you make, the names you give them,
+        the apps you hide, and any category corrections you make.</li>
+    </ul>
+
+    <h2>What Tidy stores, and where</h2>
+    <p>All of it in the app's private storage on your device, which no other app can read:</p>
+    <ul>
+      <li>Your home-screen layout — which apps are in which folders, in what order — as a
+        single file named <code>layout.json</code>.</li>
+      <li>Your settings, such as grid size and chosen sort order.</li>
+      <li>Up to twelve previous layouts, so any reorganisation can be undone.</li>
+    </ul>
+    <p>Usage statistics are read fresh from Android each time they are needed and are
+      <strong>never written to storage</strong>.</p>
+
+    <h2>What Tidy does NOT do</h2>
+    <ul>
+      <li>It does <strong>not</strong> send any data to us, to any server, or to any third
+        party — it has no ability to.</li>
+      <li>It has <strong>no</strong> analytics, advertising, tracking, or crash-reporting
+        SDKs of any kind.</li>
+      <li>It has <strong>no</strong> user accounts and requires <strong>no</strong> sign-in.</li>
+      <li>It does <strong>not</strong> read your files, photos, messages, contacts, calendar,
+        location, microphone or camera.</li>
+      <li>It does <strong>not</strong> read the contents of any other app, or watch what you do
+        inside them.</li>
+      <li>It does <strong>not</strong> modify any other launcher's home screen. No Android app
+        can, which is why Tidy has to be a launcher itself.</li>
+    </ul>
+
+    <h2>Android's own backup</h2>
+    <p>For completeness, there is exactly one way a Tidy file can leave your device, and it is
+      not Tidy that does it.</p>
+    <p>If you have Android's <strong>Backup by Google One</strong> switched on, Android's backup
+      system may include Tidy's <code>layout.json</code> and settings, so your arrangement is
+      restored when you set up a new phone. This is performed by the operating system, not by
+      the app. On Android 9 and later this backup is encrypted with a key derived from your
+      device PIN, pattern or password, which Google does not hold.</p>
+    <p>The file contains the package names of your apps and the folder names you chose. It
+      contains no usage statistics and no personal content. You can prevent it entirely by
+      turning off backup for Tidy in <em>Settings → Google → Backup</em>, or by turning off
+      device backup altogether.</p>
+
+    <h2>Data sharing and selling</h2>
+    <p>None, of any kind, ever. No data is transmitted off your device by the app, so there is
+      nothing to share, sell, or hand to a third party.</p>
+
+    <h2>Data retention and deletion</h2>
+    <p>Everything Tidy stores lives only on your device. You can remove it at any time:</p>
+    <ul>
+      <li><strong>Settings → Undo everything → Rebuild home screen from scratch</strong> clears
+        the saved layout.</li>
+      <li><strong>Clear storage</strong> for Tidy in Android Settings removes everything at
+        once.</li>
+      <li><strong>Uninstalling Tidy</strong> deletes all of its local data.</li>
+    </ul>
+    <p>Because nothing is ever sent anywhere, there is no server-side copy for us to delete and
+      no deletion request for you to make.</p>
+
+    <h2>Permissions summary</h2>
+    <p>This is the complete list of permissions in the released app.</p>
+    <table>
+      <tr><th>Permission</th><th>Why it is there</th></tr>
+      <tr>
+        <td><code>PACKAGE_USAGE_STATS</code></td>
+        <td><strong>Optional.</strong> Sorting by how often you actually open apps, and the
+          adaptive dock. Granted by you in system settings, never by a pop-up, and revocable
+          at any time. Everything else works without it.</td>
+      </tr>
+      <tr>
+        <td><code>REQUEST_DELETE_PACKAGES</code></td>
+        <td>The “Uninstall” option in the app long-press menu. Android always shows its own
+          confirmation dialog; Tidy cannot remove anything on its own.</td>
+      </tr>
+      <tr>
+        <td><code>EXPAND_STATUS_BAR</code></td>
+        <td>Swiping down on the home screen opens the notification shade, as a launcher
+          should.</td>
+      </tr>
+      <tr>
+        <td><code>VIBRATE</code></td>
+        <td>Haptic feedback when you pick up, drag and drop an icon.</td>
+      </tr>
+      <tr>
+        <td><code>RECEIVE_BOOT_COMPLETED</code></td>
+        <td>Loading your app list shortly after the phone starts, so your home screen is ready
+          the first time you press Home.</td>
+      </tr>
+      <tr>
+        <td><code>WAKE_LOCK</code>, <code>FOREGROUND_SERVICE</code></td>
+        <td>Required by Android's standard background-task library, used only for the optional
+          automatic re-sort. That feature is switched off by default.</td>
+      </tr>
+    </table>
+    <p class="muted">Tidy deliberately does <strong>not</strong> request
+      <code>QUERY_ALL_PACKAGES</code>. It uses the narrower, purpose-specific declaration that
+      makes only launchable apps visible.</p>
+
+    <h2>Children's privacy</h2>
+    <p>Tidy is a general-purpose utility and is not directed at children. It collects no
+      personal information from anyone, of any age.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>If this policy changes, the “Last updated” date above will change accordingly.</p>
+
+    <h2>Contact</h2>
+    <p>Questions? Contact: <a href="mailto:bondelero@gmail.com">bondelero@gmail.com</a></p>
+  </main>
+
+  <footer>© 2026 Tidy. This page is the official privacy policy for the Tidy Android app
+    (<code>com.tidyhome.launcher</code>).</footer>
+</body>
+</html>
